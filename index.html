@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Navexia · Custom software, websites, AI integration and automation · SDVOSB</title>
-<meta name="description" content="Navexia LLC builds custom software and websites, connects AI to existing systems, automates workflows, reviews documents, trains teams and supports what it delivers. Veteran-owned, for businesses and government.">
+<meta name="description" content="Navexia LLC is a service-disabled veteran-owned technology and consulting company in Missouri helping businesses and government organizations operate more efficiently through artificial intelligence, custom software and intelligent automation.">
 <meta name="theme-color" content="#F7F7F5">
 <meta property="og:title" content="Navexia · Custom software, websites, AI integration and automation · SDVOSB">
-<meta property="og:description" content="Navexia LLC builds custom software and websites, connects AI to existing systems, automates workflows, reviews documents, trains teams and supports what it delivers. Veteran-owned, for businesses and government.">
+<meta property="og:description" content="Navexia LLC is a service-disabled veteran-owned technology and consulting company in Missouri helping businesses and government organizations operate more efficiently through artificial intelligence, custom software and intelligent automation.">
 <meta property="og:image" content="assets/og-card.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32x32.png" sizes="32x32" type="image/png">
@@ -16,6 +16,8 @@
 <link rel="preload" href="assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/nx.css">
+<link rel="stylesheet" href="assets/prism.css">
+<link rel="modulepreload" href="assets/vendor/three.module.min.js">
 <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
 </head>
 <body id="top">
@@ -30,11 +32,13 @@
 <radialGradient id="nx-caustic" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#20B7B4" stop-opacity=".45"/><stop offset=".6" stop-color="#20B7B4" stop-opacity=".12"/><stop offset="1" stop-color="#20B7B4" stop-opacity="0"/></radialGradient>
 <filter id="nx-blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
 <filter id="nx-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="nx-goo" x="-50%" y="-100%" width="200%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -10"/></filter>
 </defs></svg>
 <header class="hdr" id="hdr"><div class="wrap">
 <a class="brand" href="./#top" aria-label="Navexia home"><img src="assets/logo-ink.png" alt="Navexia" width="160" height="19"></a>
 <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
 <nav class="nav" id="nav" aria-label="Primary"><ul>
+<li><a href="#services">Services</a></li>
 <li><a href="#capabilities">Capabilities</a></li>
 <li><a href="#how">How We Work</a></li>
 <li><a href="#serve">Who We Serve</a></li>
@@ -51,7 +55,7 @@
 <p class="tagline">Technology that makes work work better.</p>
 <p class="body">We build custom software and websites, connect AI to existing systems, automate workflows, simplify document processing, train teams and support the systems we deliver.</p>
 <p class="small">For businesses and government offices. Built to a written scope, tested against agreed criteria and handed off with a person accountable.</p>
-<div class="ctas"><a class="btn btn-p" href="#contact">Discuss a project <span class="arrow" aria-hidden="true">↗</span></a><a class="tlink" href="#capabilities">Explore what we build <span class="arrow" aria-hidden="true">↓</span></a></div>
+<div class="ctas"><a class="btn btn-p" data-goo href="#contact">Discuss a project <span class="arrow" aria-hidden="true">↗</span></a><a class="tlink" href="#capabilities">Explore what we build <span class="arrow" aria-hidden="true">↓</span></a></div>
 </div>
 <div class="hero-art">
 <div class="pi-wrap" id="pi-wrap"><svg class="pi" id="pi" viewBox="0 0 680 540" role="img" aria-labelledby="pi-t pi-d">
@@ -158,8 +162,54 @@
 <div class="cred"><span>Service-Disabled Veteran-Owned Small Business</span><span>UEI<b>HBH1ADXNSF26</b></span><span>CAGE<b>18VB5</b></span><span>SAM.gov<b>ACTIVE</b></span></div>
 </div></section>
 
+<section class="px dark" id="services" aria-labelledby="px-h"><div class="wrap">
+<div class="px-head">
+<div><span class="lbl">Navexia LLC · Nine core services</span><h2 class="h2" id="px-h">One purpose. Nine ways to make work work better<span class="dot">.</span></h2></div>
+<div class="px-intro"><p class="lead">Navexia LLC is a service-disabled veteran-owned technology and consulting company based in Missouri, focused on helping businesses and government organizations operate more efficiently through artificial intelligence, custom software and intelligent automation.</p>
+<p>Navexia bridges the gap between complex technology and practical business needs, developing solutions that reduce administrative workloads, streamline operations, improve decision-making and lower operating costs.</p></div>
+</div>
+<div class="px-bar">
+<div class="px-modes" role="group" aria-label="Render mode for the Purpose Prism"><button type="button" data-mode="glass" aria-pressed="true">3D Glass</button><button type="button" data-mode="orbital" aria-pressed="false">Orbital Map</button><button type="button" data-mode="dither" aria-pressed="false">Dither Cloud</button><button type="button" data-mode="ascii" aria-pressed="false">ASCII X-Ray</button></div>
+<label class="px-scrub" for="px-scrub"><span>Spiral</span><input type="range" id="px-scrub" min="0" max="100" value="0" step="1"><b id="px-scrub-v" aria-hidden="true">000</b><span class="sr">Expand the nine-service spiral</span></label>
+</div>
+<div class="px-stage" id="px-stage">
+<canvas id="px-canvas" aria-hidden="true"></canvas>
+<svg class="px-fallback" viewBox="0 0 800 560" role="img" aria-label="The Purpose Prism: a faceted glass prism at the center of a spiral of nine service nodes"><g fill="none" stroke-width="1.2"><ellipse cx="300" cy="470" rx="250" ry="34" stroke="#15303F"/><ellipse cx="300" cy="470" rx="170" ry="23" stroke="#15303F"/><path d="M300 240 Q 361 360 422 390" stroke="#20B7B4" stroke-opacity=".55"/><path d="M300 255 Q 358 350 416 380" stroke="#20B7B4" stroke-opacity=".55"/><path d="M300 270 Q 300 329 301 359" stroke="#20B7B4" stroke-opacity=".55"/><path d="M300 285 Q 233 278 166 308" stroke="#20B7B4" stroke-opacity=".55"/><path d="M300 300 Q 218 207 135 237" stroke="#20B7B4" stroke-opacity=".55"/><path d="M300 315 Q 275 143 250 173" stroke="#20B7B4" stroke-opacity=".55"/><path d="M300 330 Q 363 111 425 141" stroke="#20B7B4" stroke-opacity=".55"/><path d="M300 345 Q 404 111 508 141" stroke="#20B7B4" stroke-opacity=".55"/><path d="M300 360 Q 356 112 413 142" stroke="#20B7B4" stroke-opacity=".55"/><polyline points="422,390 416,380 301,359 166,308 135,237 250,173 425,141 508,141 413,142" stroke="#8D979D" stroke-dasharray="4 5" stroke-opacity=".6"/><path d="M262 150 L338 136 L352 160 L346 440 L270 452 L254 430 Z" fill="#0F2230" stroke="#BFC6CA"/><path d="M338 136 L300 168 L262 150 M300 168 L304 446" stroke="#5FD6D2" stroke-opacity=".7"/><circle cx="422" cy="390" r="13" fill="#0B1821" stroke="#5FD6D2" stroke-width="2"/><text x="438" y="378" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">01</text><circle cx="416" cy="380" r="10" fill="#0B1821" stroke="#BFC6CA" stroke-width="2"/><text x="432" y="368" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">02</text><circle cx="301" cy="359" r="10" fill="#0B1821" stroke="#BFC6CA" stroke-width="2"/><text x="317" y="347" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">03</text><circle cx="166" cy="308" r="10" fill="#0B1821" stroke="#BFC6CA" stroke-width="2"/><text x="182" y="296" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">04</text><circle cx="135" cy="237" r="10" fill="#0B1821" stroke="#BFC6CA" stroke-width="2"/><text x="151" y="225" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">05</text><circle cx="250" cy="173" r="10" fill="#0B1821" stroke="#BFC6CA" stroke-width="2"/><text x="266" y="161" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">06</text><circle cx="425" cy="141" r="10" fill="#0B1821" stroke="#BFC6CA" stroke-width="2"/><text x="441" y="129" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">07</text><circle cx="508" cy="141" r="10" fill="#0B1821" stroke="#BFC6CA" stroke-width="2"/><text x="524" y="129" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">08</text><circle cx="413" cy="142" r="10" fill="#0B1821" stroke="#BFC6CA" stroke-width="2"/><text x="429" y="130" fill="#A9B8C4" stroke="none" font-family="IBM Plex Mono, monospace" font-size="12">09</text></g></svg>
+<svg class="px-lines" id="px-lines" aria-hidden="true" focusable="false"></svg>
+<div class="px-tags" id="px-tags" aria-hidden="true"></div>
+<div class="px-hud" aria-hidden="true"><i></i><span>PURPOSE PRISM</span><b id="px-hud-mode">3D GLASS</b></div>
+<div class="px-lock" id="px-lock" aria-hidden="true">CORE ALIGNED · 9/9</div>
+<aside class="px-card" id="px-card" aria-live="polite" aria-label="Selected service"><span class="px-card-k">Service <b id="px-card-n">01</b> / 09</span><h3 id="px-card-t">AI Integration &amp; Consulting</h3><p id="px-card-d">Helping organizations identify and implement practical artificial intelligence solutions.</p></aside>
+</div>
+<ol class="px-svc" id="px-svc" aria-label="Navexia core services">
+<li class="px-li is-on"><span class="mono">01 / 09</span><h3 class="px-chip-t">AI Integration &amp; Consulting</h3><p>Helping organizations identify and implement practical artificial intelligence solutions.</p><button type="button" class="px-chip" data-i="0" aria-pressed="true"><span class="sr">Focus AI Integration and Consulting in the Purpose Prism</span></button></li>
+<li class="px-li"><span class="mono">02 / 09</span><h3 class="px-chip-t">Workflow Automation</h3><p>Automating repetitive tasks, administrative processes, reporting and internal operations.</p><button type="button" class="px-chip" data-i="1" aria-pressed="false"><span class="sr">Focus Workflow Automation in the Purpose Prism</span></button></li>
+<li class="px-li"><span class="mono">03 / 09</span><h3 class="px-chip-t">Custom Software Development</h3><p>Building tailored applications, dashboards, management systems and digital platforms.</p><button type="button" class="px-chip" data-i="2" aria-pressed="false"><span class="sr">Focus Custom Software Development in the Purpose Prism</span></button></li>
+<li class="px-li"><span class="mono">04 / 09</span><h3 class="px-chip-t">Website &amp; Application Development</h3><p>Creating modern, accessible websites, web applications and customer portals.</p><button type="button" class="px-chip" data-i="3" aria-pressed="false"><span class="sr">Focus Website and Application Development in the Purpose Prism</span></button></li>
+<li class="px-li"><span class="mono">05 / 09</span><h3 class="px-chip-t">Intelligent Document Processing</h3><p>Automating document extraction, classification, verification and data entry.</p><button type="button" class="px-chip" data-i="4" aria-pressed="false"><span class="sr">Focus Intelligent Document Processing in the Purpose Prism</span></button></li>
+<li class="px-li"><span class="mono">06 / 09</span><h3 class="px-chip-t">AI Agents &amp; Virtual Assistants</h3><p>Developing intelligent chatbots, voice agents and automated customer service solutions.</p><button type="button" class="px-chip" data-i="5" aria-pressed="false"><span class="sr">Focus AI Agents and Virtual Assistants in the Purpose Prism</span></button></li>
+<li class="px-li"><span class="mono">07 / 09</span><h3 class="px-chip-t">Systems Integration</h3><p>Connecting existing software, databases and business platforms.</p><button type="button" class="px-chip" data-i="6" aria-pressed="false"><span class="sr">Focus Systems Integration in the Purpose Prism</span></button></li>
+<li class="px-li"><span class="mono">08 / 09</span><h3 class="px-chip-t">AI Training &amp; Education</h3><p>Helping organizations understand, adopt and effectively utilize emerging technologies.</p><button type="button" class="px-chip" data-i="7" aria-pressed="false"><span class="sr">Focus AI Training and Education in the Purpose Prism</span></button></li>
+<li class="px-li"><span class="mono">09 / 09</span><h3 class="px-chip-t">Government Contracting</h3><p>Pursuing federal, state and local technology contracts as an SBA-certified SDVOSB.</p><button type="button" class="px-chip" data-i="8" aria-pressed="false"><span class="sr">Focus Government Contracting in the Purpose Prism</span></button></li>
+</ol>
+<div class="px-foot"><p>Defined scopes · Measurable outcomes · Human-reviewed deliverables</p><a class="btn btn-p" data-goo href="#contact">Discuss a project <span class="arrow" aria-hidden="true">↗</span></a></div>
+</div></section>
+
+<section class="sec px-why" id="different" aria-labelledby="diff-h"><div class="wrap">
+<div class="px-why-grid">
+<div class="rv"><span class="lbl">What makes Navexia different</span><h2 class="h2" id="diff-h">Solve the problem. Don't just sell the technology<span class="dot">.</span></h2>
+<p class="big">Navexia combines real-world business leadership, experienced software development resources and emerging AI technologies to solve operational problems—not simply sell technology.</p>
+<p class="body">Its approach emphasizes defined project scopes, measurable outcomes, responsible AI implementation and human-reviewed deliverables.</p>
+<ul class="px-pillars"><li>Defined project scopes</li><li>Measurable outcomes</li><li>Responsible AI implementation</li><li>Human-reviewed deliverables</li></ul></div>
+<div class="px-mission rv" style="--i:1"><span class="lbl">Mission</span>
+<svg viewBox="0 0 420 40" aria-hidden="true" focusable="false"><path d="M0 20H420" stroke="rgba(255,255,255,.14)"/><circle cx="22" cy="20" r="3.5" fill="rgba(255,255,255,.4)"/><circle cx="69" cy="20" r="3.5" fill="rgba(255,255,255,.4)"/><circle cx="116" cy="20" r="3.5" fill="rgba(255,255,255,.4)"/><circle cx="163" cy="20" r="3.5" fill="rgba(255,255,255,.4)"/><circle cx="210" cy="20" r="6" fill="#20B7B4"/><circle cx="257" cy="20" r="3.5" fill="rgba(255,255,255,.4)"/><circle cx="304" cy="20" r="3.5" fill="rgba(255,255,255,.4)"/><circle cx="351" cy="20" r="3.5" fill="rgba(255,255,255,.4)"/><circle cx="398" cy="20" r="3.5" fill="rgba(255,255,255,.4)"/></svg>
+<p class="px-mission-q">To empower organizations through intelligent technology while creating meaningful career opportunities for those who have served.</p>
+<p class="px-sig"><b>Navexia — Intelligence with Purpose.</b> · navexia.net</p></div>
+</div>
+</div></section>
+
 <section class="sec sec-white" id="capabilities" aria-labelledby="cap-h"><div class="wrap">
-<div class="sec-head rv"><div><span class="lbl">Capabilities · six equal services</span><h2 class="h2" id="cap-h">Technology should solve a real problem<span class="dot">.</span></h2></div>
+<div class="sec-head rv"><div><span class="lbl">Capabilities · the work up close</span><h2 class="h2" id="cap-h">Technology should solve a real problem<span class="dot">.</span></h2></div>
 <p class="lead">Not every organization needs another software subscription. Sometimes it needs a better tool. Sometimes two systems need to talk. Sometimes a repetitive process needs to disappear. Navexia designs and builds practical technology around the way people actually work.</p></div>
 <div class="caps"><article class="cap rv" style="--i:0" aria-labelledby="cap-0">
 <div class="cap-vis"><svg class="art" viewBox="0 0 640 360" aria-hidden="true" focusable="false">
@@ -473,14 +523,15 @@
 <section class="closing dark" aria-labelledby="close-h"><div class="wrap">
 <svg viewBox="0 0 560 60" aria-hidden="true" focusable="false"><path d="M0 30H560" stroke="rgba(255,255,255,.14)"/><circle cx="60" cy="30" r="4" fill="rgba(255,255,255,.35)"/><circle cx="148" cy="30" r="4" fill="rgba(255,255,255,.35)"/><circle cx="236" cy="30" r="4" fill="rgba(255,255,255,.35)"/><circle cx="324" cy="30" r="7" fill="#20B7B4"/><circle cx="412" cy="30" r="4" fill="rgba(255,255,255,.35)"/><circle cx="500" cy="30" r="4" fill="rgba(255,255,255,.35)"/></svg>
 <h2 class="h2" id="close-h">Intelligence with Purpose<span class="dot">.</span></h2>
-<p>Built around real work. Delivered with accountability.</p>
-<div class="ctas" style="justify-content:center"><a class="btn btn-p" href="#contact">Discuss a project <span class="arrow" aria-hidden="true">↗</span></a></div>
+<p>To empower organizations through intelligent technology while creating meaningful career opportunities for those who have served.</p>
+<p class="px-sig-close">Navexia — Intelligence with Purpose. · navexia.net</p>
+<div class="ctas" style="justify-content:center"><a class="btn btn-p" data-goo href="#contact">Discuss a project <span class="arrow" aria-hidden="true">↗</span></a></div>
 </div></section>
 </main>
 <footer class="ftr"><div class="wrap">
 <div class="ftr-grid">
 <div><img src="assets/logo-light.png" alt="Navexia" width="152" height="18"><p>Intelligence with Purpose.</p><p>Veteran-owned, owner-operated.</p><p>Springfield, Missouri</p></div>
-<div><h2>Explore</h2><ul><li><a href="#capabilities">Capabilities</a></li><li><a href="#workbench">The Workbench</a></li><li><a href="#how">How We Work</a></li><li><a href="government/">Government</a></li><li><a href="#about">About</a></li></ul></div>
+<div><h2>Explore</h2><ul><li><a href="#services">Core Services</a></li><li><a href="#capabilities">Capabilities</a></li><li><a href="#workbench">The Workbench</a></li><li><a href="#how">How We Work</a></li><li><a href="government/">Government</a></li><li><a href="#about">About</a></li></ul></div>
 <div><h2>Contact</h2><ul><li><a href="mailto:navexiateam@gmail.com">navexiateam@gmail.com</a></li><li><a href="tel:+14174594209">(417) 459-4209</a></li><li><a href="#contact">Discuss a project</a></li></ul></div>
 </div>
 <div class="ftr-bot"><span class="ids">NAVEXIA LLC · UEI HBH1ADXNSF26 · CAGE 18VB5</span>
@@ -489,4 +540,6 @@
 </div></footer>
 <script src="assets/nx.js" defer></script>
 <script src="assets/reel.js" defer></script>
+<script src="assets/goo.js" defer></script>
+<script type="module" src="assets/prism.js"></script>
 </body></html>
